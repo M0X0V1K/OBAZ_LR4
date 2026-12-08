@@ -22,7 +22,7 @@ def tokens(text):
 def split_mark(text):
     match = re.fullmatch(r"(.*?)\*\*(" + WORD + r")\*\*(.*?)", text, re.S)
     if not match or "**" in match[1] + match[3]:
-        raise ValueError("Отметьте ровно одно русское слово двойными звёздочками, например **оценку**.")
+        raise ValueError("Отметьте ровно одно русское слово двойными звёздочками, например **слово**.")
     return match[1], lemma(match[2]), match[3]
 
 
